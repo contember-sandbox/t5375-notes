@@ -5,17 +5,17 @@
     "": {
       "name": "t5375-notes",
       "dependencies": {
-        "@fabrika/app": "0.9.0-dev.114",
-        "@fabrika/db": "0.9.0-dev.114",
-        "@fabrika/provider-cloudflare": "0.9.0-dev.114",
+        "@fabrika/app": "0.9.0-dev.113",
+        "@fabrika/db": "0.9.0-dev.113",
+        "@fabrika/provider-cloudflare": "0.9.0-dev.113",
         "kysely": "0.29.6",
         "zod": "^3.25.76",
       },
       "devDependencies": {
         "@cloudflare/workers-types": "^4.20260702.1",
-        "@fabrika/check": "0.9.0-dev.114",
-        "@fabrika/cli": "0.9.0-dev.114",
-        "@fabrika/platform": "0.9.0-dev.114",
+        "@fabrika/check": "0.9.0-dev.113",
+        "@fabrika/cli": "0.9.0-dev.113",
+        "@fabrika/platform": "0.9.0-dev.113",
         "@types/bun": "^1.4.3",
         "lopata": "^0.30.1",
         "oblaka-iac": "^0.0.24",
@@ -107,41 +107,41 @@
 
     "@esbuild/win32-x64": ["@esbuild/win32-x64@0.28.2", "", { "os": "win32", "cpu": "x64" }, "sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g=="],
 
-    "@fabrika/app": ["@fabrika/app@0.9.0-dev.114", "", { "dependencies": { "@fabrika/auth": "0.9.0-dev.114", "@fabrika/auth-core": "0.9.0-dev.114", "@fabrika/db": "0.9.0-dev.114", "@fabrika/email": "0.9.0-dev.114", "@fabrika/jwks": "0.9.0-dev.114", "@fabrika/platform": "0.9.0-dev.114", "@fabrika/platform-node": "0.9.0-dev.114", "@fabrika/proxy-core": "0.9.0-dev.114", "altcha-lib": "2.6.0", "jose": "^5.9.0", "postgres": "3.4.11" }, "peerDependencies": { "@happy-dom/global-registrator": "^20.11.2", "react": "^19.0.0", "zod": "^3.25.76" }, "optionalPeers": ["@happy-dom/global-registrator", "react"] }, "sha512-W6zYa0b42z6/e5V7M7O0269cwHNygXXd0mPIVlBxroVDNMnVtYlF6BOCr+DdSsoCq4GJsT0r3R/f6YajKTjqbA=="],
+    "@fabrika/app": ["@fabrika/app@0.9.0-dev.113", "", { "dependencies": { "@fabrika/auth": "0.9.0-dev.113", "@fabrika/auth-core": "0.9.0-dev.113", "@fabrika/db": "0.9.0-dev.113", "@fabrika/email": "0.9.0-dev.113", "@fabrika/jwks": "0.9.0-dev.113", "@fabrika/platform": "0.9.0-dev.113", "@fabrika/platform-node": "0.9.0-dev.113", "@fabrika/proxy-core": "0.9.0-dev.113", "altcha-lib": "2.6.0", "jose": "^5.9.0", "postgres": "3.4.11" }, "peerDependencies": { "@happy-dom/global-registrator": "^20.11.2", "react": "^19.0.0", "zod": "^3.25.76" }, "optionalPeers": ["@happy-dom/global-registrator", "react"] }, "sha512-WEMCV6DeMDeJlabe0W9HhWYLTOxUS8JhmqBwO3YQHdHnjdROyrwRINYFkPs/Axrxh513JKF3xBieQiUuxOy46A=="],
 
-    "@fabrika/auth": ["@fabrika/auth@0.9.0-dev.114", "", { "dependencies": { "@fabrika/auth-core": "0.9.0-dev.114", "@fabrika/jwks": "0.9.0-dev.114", "zod": "^3.25.76" } }, "sha512-qswck3JmqXKuMzelCf5TgA5XKATmMbu2ROrqYgtNPyM78cBrWOrSbTxcTsA+yulZAn6sDiatCWlZs7a29+aP6w=="],
+    "@fabrika/auth": ["@fabrika/auth@0.9.0-dev.113", "", { "dependencies": { "@fabrika/auth-core": "0.9.0-dev.113", "@fabrika/jwks": "0.9.0-dev.113", "zod": "^3.25.76" } }, "sha512-0PJIe1vXe0PTYyj6HiDtDOJC7atMzLF0MYXonVmBPNSlHOQtij9c5CjzDkEX4J16s2A1r4s6AOpSI97mIuPiIw=="],
 
-    "@fabrika/auth-core": ["@fabrika/auth-core@0.9.0-dev.114", "", {}, "sha512-4pNb3x1iViBL7D0BVlBPZRmjoTQhG3Sh7gqj6jq1JgvA99GTw1+X11yujfpU0qMxGx2kl1hmFVN1g43u7EM1cQ=="],
+    "@fabrika/auth-core": ["@fabrika/auth-core@0.9.0-dev.113", "", {}, "sha512-qCWOh6D1CzujeHyqpvD2w9zDJ49NtV/0smtbLXG+7rgp72ngz9PHOWnHBXM11M3kv52ZFM2ByVYnM40qxqKGDw=="],
 
-    "@fabrika/aws-signing": ["@fabrika/aws-signing@0.9.0-dev.114", "", {}, "sha512-Zt1igST+LkR/RCFZZHlRJvTIg9z6rFAbnJAgkMu3J4qKrITlczem+a+uLvmz+XjF49aOCAv1TAVZt5rNsBPrXQ=="],
+    "@fabrika/aws-signing": ["@fabrika/aws-signing@0.9.0-dev.113", "", {}, "sha512-S2QH1L9ZdJ1wlKzow08lsjw1ZYuf7ivjEEH1xbaoY1V1mOAdvBcpxC3s5bengLCTmoPB+707f79agLPFI4Vq+w=="],
 
-    "@fabrika/check": ["@fabrika/check@0.9.0-dev.114", "", { "dependencies": { "@babel/parser": "8.0.7", "@fabrika/app": "0.9.0-dev.114", "@fabrika/auth-core": "0.9.0-dev.114", "@fabrika/db": "0.9.0-dev.114", "@fabrika/operations-contract": "0.9.0-dev.114", "@fabrika/platform-node": "0.9.0-dev.114", "zod": "^3.25.76" }, "bin": { "fabrika-check": "src/cli.ts", "fabrika-source-maps": "src/source-maps-cli.ts" } }, "sha512-ZJgJGEZywewdznXontbxGbNTQMTYAFV7A8YcodDINbFAPM2T19egJD91lGShCJyFLyCOeewikvQYYn1xaNORrA=="],
+    "@fabrika/check": ["@fabrika/check@0.9.0-dev.113", "", { "dependencies": { "@babel/parser": "8.0.7", "@fabrika/app": "0.9.0-dev.113", "@fabrika/auth-core": "0.9.0-dev.113", "@fabrika/db": "0.9.0-dev.113", "@fabrika/operations-contract": "0.9.0-dev.113", "@fabrika/platform-node": "0.9.0-dev.113", "zod": "^3.25.76" }, "bin": { "fabrika-check": "src/cli.ts", "fabrika-source-maps": "src/source-maps-cli.ts" } }, "sha512-FIxiJEdfE5HNqRSzLuLMlWYtzUhTJ9WdTmJRKBh/YW/UtTqVeWJPY2N4iJ+tOB14Dg96Dc2Puhh+PZzsbp0Anw=="],
 
-    "@fabrika/cli": ["@fabrika/cli@0.9.0-dev.114", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.114", "@fabrika/auth-core": "0.9.0-dev.114", "@fabrika/check": "0.9.0-dev.114", "@fabrika/control-contract": "0.9.0-dev.114", "@fabrika/db": "0.9.0-dev.114", "@fabrika/iam-contract": "0.9.0-dev.114", "@fabrika/operations-contract": "0.9.0-dev.114", "@fabrika/platform": "0.9.0-dev.114", "@fabrika/platform-node": "0.9.0-dev.114", "@fabrika/provider-contract": "0.9.0-dev.114", "jose": "^5.9.0", "zod": "^3.25.76" }, "peerDependencies": { "@fabrika/builder": "0.9.0-dev.114", "@fabrika/provider-cloudflare": "0.9.0-dev.114", "@fabrika/provider-zerops": "0.9.0-dev.114" }, "optionalPeers": ["@fabrika/builder", "@fabrika/provider-cloudflare", "@fabrika/provider-zerops"], "bin": { "fabrika": "src/index.ts" } }, "sha512-kOUKL6XOyclQynnQva2VHI57eWbFD9PAZX2viuLhpXYaotMHMk2En8Dxu+7clOmEELBn/oUd3qgJvE5BKOAVhw=="],
+    "@fabrika/cli": ["@fabrika/cli@0.9.0-dev.113", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.113", "@fabrika/auth-core": "0.9.0-dev.113", "@fabrika/check": "0.9.0-dev.113", "@fabrika/control-contract": "0.9.0-dev.113", "@fabrika/db": "0.9.0-dev.113", "@fabrika/iam-contract": "0.9.0-dev.113", "@fabrika/operations-contract": "0.9.0-dev.113", "@fabrika/platform": "0.9.0-dev.113", "@fabrika/platform-node": "0.9.0-dev.113", "@fabrika/provider-contract": "0.9.0-dev.113", "jose": "^5.9.0", "zod": "^3.25.76" }, "peerDependencies": { "@fabrika/builder": "0.9.0-dev.113", "@fabrika/provider-cloudflare": "0.9.0-dev.113", "@fabrika/provider-zerops": "0.9.0-dev.113" }, "optionalPeers": ["@fabrika/builder", "@fabrika/provider-cloudflare", "@fabrika/provider-zerops"], "bin": { "fabrika": "src/index.ts" } }, "sha512-BdMg/LZN11SCcaKnJtFWv/MB7NGtTupMIizOIXMEcboIS/acJOU4FYdBEjRT6UdW0RRO37C59GfIzPgDf8urkg=="],
 
-    "@fabrika/control-contract": ["@fabrika/control-contract@0.9.0-dev.114", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.114", "@fabrika/auth-core": "0.9.0-dev.114", "@fabrika/iam-contract": "0.9.0-dev.114", "@fabrika/operations-contract": "0.9.0-dev.114", "@fabrika/provider-contract": "0.9.0-dev.114", "zod": "^3.25.76" } }, "sha512-KuKhynBLEBjX8uHfiLkYSbGTe6nD8NAVbfIn+SZA138JRAt47/qrC4+D0Eom5ebbZ5YF9Nh7mGuvqYCEXF4hsQ=="],
+    "@fabrika/control-contract": ["@fabrika/control-contract@0.9.0-dev.113", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.113", "@fabrika/auth-core": "0.9.0-dev.113", "@fabrika/iam-contract": "0.9.0-dev.113", "@fabrika/operations-contract": "0.9.0-dev.113", "@fabrika/provider-contract": "0.9.0-dev.113", "zod": "^3.25.76" } }, "sha512-T7hIcNGn+hKpbG4qrmIMu6drcCz6Kxhj7AQ7p61G3YeZrAY2ZbrgG3yxNnFaEFmxkWVlEa0/yW411UJ+Xj3K5A=="],
 
-    "@fabrika/db": ["@fabrika/db@0.9.0-dev.114", "", { "dependencies": { "@fabrika/auth-core": "0.9.0-dev.114", "@fabrika/platform": "0.9.0-dev.114", "@fabrika/platform-node": "0.9.0-dev.114", "kysely": "0.29.6", "kysely-postgres-js": "5.0.1", "zod": "^3.25.76" } }, "sha512-e6RzC/eJvkNPglWIhnRsWkPqJ/A6ZhSpfCR4+XsH2msPfdXQFvSIi/ZlLOjbydrn/4+xGh8DOwksyAxFbN1lFw=="],
+    "@fabrika/db": ["@fabrika/db@0.9.0-dev.113", "", { "dependencies": { "@fabrika/auth-core": "0.9.0-dev.113", "@fabrika/platform": "0.9.0-dev.113", "@fabrika/platform-node": "0.9.0-dev.113", "kysely": "0.29.6", "kysely-postgres-js": "5.0.1", "zod": "^3.25.76" } }, "sha512-SJ/PgqhTb8FbomhPA6dI0UgnMVP9j2m4m71wBP6SLZVXx5cquc9yhJ7A2mSESsNP50KE8JAQibQ1Ly081NuuBQ=="],
 
-    "@fabrika/email": ["@fabrika/email@0.9.0-dev.114", "", { "dependencies": { "@fabrika/aws-signing": "0.9.0-dev.114", "zod": "^3.25.76" } }, "sha512-b5gr4IKrrnztuIMpO62U5a1MNpL0ZnMzSnQ1nPDUhiq68aqJguojveoltySEG4InOSs220GS4oLw1wOi5ImkKg=="],
+    "@fabrika/email": ["@fabrika/email@0.9.0-dev.113", "", { "dependencies": { "@fabrika/aws-signing": "0.9.0-dev.113", "zod": "^3.25.76" } }, "sha512-KBKGwG1jnyEL+6OQ/9X8lW5UJFZFyWjX3ODk1eTkt1M715ZTg+RSAKDpXce9v3ulh2r6feX+F6wGnG9W4pZ6JA=="],
 
-    "@fabrika/iam-contract": ["@fabrika/iam-contract@0.9.0-dev.114", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.114", "@fabrika/auth-core": "0.9.0-dev.114", "@fabrika/proxy-core": "0.9.0-dev.114" } }, "sha512-vGUNIlYF8vPcbfKJwKH5VPUnZm/oKjVwrGEQjk0b476Cne65FLESZ6NoFAagUKWsvECM/thytseogfbgYZAdMA=="],
+    "@fabrika/iam-contract": ["@fabrika/iam-contract@0.9.0-dev.113", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.113", "@fabrika/auth-core": "0.9.0-dev.113", "@fabrika/proxy-core": "0.9.0-dev.113" } }, "sha512-RDhKjasXewC3XPQbg4gKJu7obX3cbEZZIj3vq9ouX1MtexT5N0w9fpwC3dar8pw3zZSXmqhARogdPaDdBAx8tQ=="],
 
-    "@fabrika/installation-init": ["@fabrika/installation-init@0.9.0-dev.114", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.114", "@fabrika/auth": "0.9.0-dev.114", "@fabrika/auth-core": "0.9.0-dev.114", "@fabrika/email": "0.9.0-dev.114", "@fabrika/iam-contract": "0.9.0-dev.114", "@fabrika/proxy-core": "0.9.0-dev.114", "zod": "^3.25.76" } }, "sha512-dQyjFzeLovpwNBJ6+J0qjpKS5k2IGfy62WBXsxFi3UIiFcDuu84vklY/d57ZH5QyTkFH35+K7FJ4yc8NnBLEPA=="],
+    "@fabrika/installation-init": ["@fabrika/installation-init@0.9.0-dev.113", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.113", "@fabrika/auth": "0.9.0-dev.113", "@fabrika/auth-core": "0.9.0-dev.113", "@fabrika/email": "0.9.0-dev.113", "@fabrika/iam-contract": "0.9.0-dev.113", "@fabrika/proxy-core": "0.9.0-dev.113", "zod": "^3.25.76" } }, "sha512-QcAvllzZ6UnZkeFErZ0M1MRXWPksfPKes1XSE/ng+29qHQWLUhA5azx2uJFrHHafAqxxdIMrMB9j8FpmT80TAw=="],
 
-    "@fabrika/jwks": ["@fabrika/jwks@0.9.0-dev.114", "", { "dependencies": { "@fabrika/auth-core": "0.9.0-dev.114", "jose": "^5.9.0", "zod": "^3.25.76" } }, "sha512-4Yxn8sq2MIGjx0zx1K8MYzelKHt6N3cxPlJA5eaJDLb6uDbcZqn//2+yu0KXYm5DWbEVKB8+lVMXOherv+OgGA=="],
+    "@fabrika/jwks": ["@fabrika/jwks@0.9.0-dev.113", "", { "dependencies": { "@fabrika/auth-core": "0.9.0-dev.113", "jose": "^5.9.0", "zod": "^3.25.76" } }, "sha512-n3IXFN6XGOX0/QVU0mby4O1VyJykcdvPxOts9OpStqA6RY0hQOVGN55LXrqK1e60/iBhoLsjTM2Bn5pkM6r6rw=="],
 
-    "@fabrika/operations-contract": ["@fabrika/operations-contract@0.9.0-dev.114", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.114", "zod": "^3.25.76" } }, "sha512-LpyXl3+RUPPp3EJRNJvdYXIbCpe99UsABwK+K9UbmFD9YcSAwVTGg5lT1OSoEr4Q/h83tImgkX7BmpYkxppq9A=="],
+    "@fabrika/operations-contract": ["@fabrika/operations-contract@0.9.0-dev.113", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.113", "zod": "^3.25.76" } }, "sha512-WAAe+mhBM9NG3T0LMNAAxJveiSelL0YjxF7R447nX2NE98wvFIEosEn6ivnZuypArnSYfZL056tnl6bfydTSjQ=="],
 
-    "@fabrika/platform": ["@fabrika/platform@0.9.0-dev.114", "", {}, "sha512-kfFY0dKagRviTQ7qUij+HMgcowyqX7+4YhaMxoV/vmSrdvD/EdMHJfLEW+PFpERk6HteJoQwoI53lpATRJGbyw=="],
+    "@fabrika/platform": ["@fabrika/platform@0.9.0-dev.113", "", {}, "sha512-+8mO4hJoFuzyXTOCk6NTuTahVbg92RkZE+OF6S/BA6ONTDQp0GFxNxf8xi+l5e2AhIsMm4bP3Xg1rsyjTaS7bg=="],
 
-    "@fabrika/platform-node": ["@fabrika/platform-node@0.9.0-dev.114", "", { "dependencies": { "@fabrika/aws-signing": "0.9.0-dev.114", "@fabrika/platform": "0.9.0-dev.114" } }, "sha512-7NaZEPMscQibY6D3c6GbZvCKbkHhSSKLzTj4cHdqmZGM+yGEW7WFoTlQmlFzfP8tLGWPi7J09GhpO9aRYF7VLQ=="],
+    "@fabrika/platform-node": ["@fabrika/platform-node@0.9.0-dev.113", "", { "dependencies": { "@fabrika/aws-signing": "0.9.0-dev.113", "@fabrika/platform": "0.9.0-dev.113" } }, "sha512-hulik3Oe1WINoRAx2ovu2YkJEsjE5UDE67LSQOna9rbTy0tpSW5RnGzHd176KxCQQag64IHNs4rnvGVv5/HCaw=="],
 
-    "@fabrika/provider-cloudflare": ["@fabrika/provider-cloudflare@0.9.0-dev.114", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.114", "@fabrika/auth": "0.9.0-dev.114", "@fabrika/auth-core": "0.9.0-dev.114", "@fabrika/aws-signing": "0.9.0-dev.114", "@fabrika/check": "0.9.0-dev.114", "@fabrika/db": "0.9.0-dev.114", "@fabrika/email": "0.9.0-dev.114", "@fabrika/iam-contract": "0.9.0-dev.114", "@fabrika/installation-init": "0.9.0-dev.114", "@fabrika/platform-node": "0.9.0-dev.114", "@fabrika/provider-contract": "0.9.0-dev.114", "@fabrika/proxy-core": "0.9.0-dev.114", "ignore": "^5.3.2", "oblaka-iac": "^0.0.24", "zod": "^3.25.76" } }, "sha512-VWpkHLf3pz0pNTAgvwQ/PfkMbm21+lhJJAgEuYbgthxNTBO5STJ7/WcSjCidrOIruj6oP9uZdRogFHYtQiaDEw=="],
+    "@fabrika/provider-cloudflare": ["@fabrika/provider-cloudflare@0.9.0-dev.113", "", { "dependencies": { "@fabrika/app": "0.9.0-dev.113", "@fabrika/auth": "0.9.0-dev.113", "@fabrika/auth-core": "0.9.0-dev.113", "@fabrika/aws-signing": "0.9.0-dev.113", "@fabrika/check": "0.9.0-dev.113", "@fabrika/db": "0.9.0-dev.113", "@fabrika/email": "0.9.0-dev.113", "@fabrika/iam-contract": "0.9.0-dev.113", "@fabrika/installation-init": "0.9.0-dev.113", "@fabrika/platform-node": "0.9.0-dev.113", "@fabrika/provider-contract": "0.9.0-dev.113", "@fabrika/proxy-core": "0.9.0-dev.113", "ignore": "^5.3.2", "oblaka-iac": "^0.0.23", "zod": "^3.25.76" } }, "sha512-7sPXiAEivCqVGJPtnBMFLp0FXAuDLbotTbPofm9Ogs3YK3OH/91z7eylwAQqKKRMcp22l/SJtWS9XbC7itdI9g=="],
 
-    "@fabrika/provider-contract": ["@fabrika/provider-contract@0.9.0-dev.114", "", { "dependencies": { "@fabrika/auth-core": "0.9.0-dev.114", "@fabrika/proxy-core": "0.9.0-dev.114" } }, "sha512-Ek5of5J10O5ux5BMb3AtYWUosTzMAuvLikPoMyEyBCT59PfPpScoJseYcUkBSkWQgggp69E8SGMlQKrDY4tsFg=="],
+    "@fabrika/provider-contract": ["@fabrika/provider-contract@0.9.0-dev.113", "", { "dependencies": { "@fabrika/auth-core": "0.9.0-dev.113", "@fabrika/proxy-core": "0.9.0-dev.113" } }, "sha512-dcQzGD6iBCimOi9NpvYXXYvxTme9ponXF6r/c73VJddOM2ZtT5imcZdm0PVRglyZenxB6l4ilpS1CX0M7JeaSw=="],
 
-    "@fabrika/proxy-core": ["@fabrika/proxy-core@0.9.0-dev.114", "", { "dependencies": { "@fabrika/auth-core": "0.9.0-dev.114", "@fabrika/jwks": "0.9.0-dev.114", "@fabrika/platform": "0.9.0-dev.114", "zod": "^3.25.76" } }, "sha512-yvRESmtsVkfW7AZ5zdcgb4PSJpMw3gaX2yKEvv2JOyPPzcpHmlPsYWY+4RpkKVeCZ40DokeQSwqKbjqLq8P39Q=="],
+    "@fabrika/proxy-core": ["@fabrika/proxy-core@0.9.0-dev.113", "", { "dependencies": { "@fabrika/auth-core": "0.9.0-dev.113", "@fabrika/jwks": "0.9.0-dev.113", "@fabrika/platform": "0.9.0-dev.113", "zod": "^3.25.76" } }, "sha512-NbO5oJn/6WN16JYCMuRe7g9EUrO7Td9wtltl1bOFHEziPg+51Tq+5wdqk+p//6HOdoDUxr0RQAGd66SQw/R2cg=="],
 
     "@img/colour": ["@img/colour@1.1.0", "", {}, "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ=="],
 
@@ -300,6 +300,8 @@
     "zod": ["zod@3.25.76", "", {}, "sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ=="],
 
     "@cloudflare/workers-utils/undici": ["undici@7.30.1", "", {}, "sha512-03KrMbjIFDWQR5RNPrSw3bd1r12JpyFQl9/yxjUbJtqkjmllqC5lFjZh6ujeuJCKr8EOQvRW872Oy/az+nLYxg=="],
+
+    "@fabrika/provider-cloudflare/oblaka-iac": ["oblaka-iac@0.0.23", "", { "dependencies": { "@cloudflare/workers-utils": "^0.54.1", "jsonc-parser": "^3.3.1" }, "peerDependencies": { "typescript": "^5" }, "bin": { "oblaka": "src/commands/run.ts" } }, "sha512-JJGD30gFVySfL0a/T09tiVLWiRzMC5IHcjcL8BgPXNXmq70jiGI/aRqlraUR41b6+Bowx97iRsK6cba75mDaBQ=="],
 
     "miniflare/@cloudflare/workers-types": ["@cloudflare/workers-types@5.20261217.1", "", {}, "sha512-0Mav2trcrOoKasQhMZ23WjvmwMMRGfM2obbKsn24dWEq6i/75pZHy/4qNLkqrPQZjNG1N02o3zZokwbw74Zdqg=="],
 
